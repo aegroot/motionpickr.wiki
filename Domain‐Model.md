@@ -7,4 +7,4 @@
 
 ***
 
-<t:1695160800:d> As of writing we are busy with implementing the movie-features and user-features in our domain-model 
+ As of writing we are busy with implementing the movie-features and user-features in our domain-model 
